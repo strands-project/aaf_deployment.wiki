@@ -19,5 +19,13 @@ A number of pages on [strands_management](https://github.com/strands-project/str
 
 ## Milestones
 1. [AAF 2015 Feature Freeze](https://github.com/strands-project/aaf_deployment/milestones/aaf_2015_feature_freeze) __2/4/15__:
-2. [AAF 2015 Pre-Deployment](https://github.com/strands-project/aaf_deployment/milestones/aaf_2015_pre_deployment)
-3. [AAF 2015 Deployment](https://github.com/strands-project/aaf_deployment/milestones/aaf_2015_deployment)
+  * All features implemented for the different task
+  * A "global" scheduling approach working
+  * Basic GUIs in place with functionality
+  * The system will be ran continuously at UoL and Vienna from this point onwards, with bug fixes being integrated as soon as they arrive. 
+2. [AAF 2015 Pre-Deployment](https://github.com/strands-project/aaf_deployment/milestones/aaf_2015_pre_deployment) __13/4/15__:
+  * Henry will perform 3 days at AAF, based on the released packages
+  * The pre-deployment will comprise a staff training session, to empower AAF members of staff to operate the robot and fill confident about using it
+  * The interfaces and tasks need to be completed by this milestone, as staff training will be based on these interfaces. Minor design tweaks allowed based on feedback from staff. No structural changes in program logic or code structure beyond this point. No new features to be added either.
+3. [AAF 2015 Deployment](https://github.com/strands-project/aaf_deployment/milestones/aaf_2015_deployment) __11/5/15__:
+  * Start of the actual deployment for 30 days (including weekends)
