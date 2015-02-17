@@ -29,3 +29,7 @@ A number of pages on [strands_management](https://github.com/strands-project/str
   * The interfaces and tasks need to be completed by this milestone, as staff training will be based on these interfaces. Minor design tweaks allowed based on feedback from staff. No structural changes in program logic or code structure beyond this point. No new features to be added either.
 3. [AAF 2015 Deployment](https://github.com/strands-project/aaf_deployment/milestones/aaf_2015_deployment) __11/5/15__:
   * Start of the actual deployment for 30 days (including weekends)
+
+## Henry@AAF
+
+* For the deployment, Henry will be remotely administrated by the STRANDS team (check 
