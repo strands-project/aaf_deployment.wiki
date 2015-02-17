@@ -32,4 +32,17 @@ A number of pages on [strands_management](https://github.com/strands-project/str
 
 ## Henry@AAF
 
-* For the deployment, Henry will be remotely administrated by the STRANDS team (check 
+* For the deployment, Henry will be remotely administrated by the STRANDS team (check https://github.com/strands-project/strands_management/wiki/Y2-Integration-Scenarios for details to log in)
+* On site, two laptops are provided for staff interactions and robot monitoring, one in Tobias' and Denise's AAF office, and one at the reception desk
+  * The control interface (web service) shall be running on this: 
+    * scheduling bellbot tasks
+    * displaying the robots current screen
+    * seeing the robot on a map
+    * scheduling other tasks
+    * monitoring the robot's health (battery, disk space)
+  * The laptop in the AAF office is also the control-PC, running mongodb replication and serving the websites for the control interfaces (see above)
+* The docking station will be in the reception for Henry to approach whenever needed autonomously
+* An additional charging opportunity is in the AAF office by cable, an non-interruptable "maintenance" task shall be implemented to call the robot into the office for maintenance and charging, where it will be explicitly released again for other jobs by clicking in the GUI
+* (Video-)Recording will be disabled in the therapy wing (AAF to indicate the topological nodes that should be excluded)
+* An additional web cam shall be place above the screen for recording interactions. This shall be continuously recording data (using data_compression node) whenever permitted at low framerate.
+* Data will be uploaded during charging period to the control-PC 
