@@ -1,3 +1,5 @@
+__This is a public Wiki, no confidential information to go in here!__
+
 # AAF Deployment 2015
 
 A number of pages on strands_management describe the AAF scenario in greater detail:
