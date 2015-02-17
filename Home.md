@@ -2,7 +2,7 @@ __This is a public Wiki, no confidential information to go in here!__
 
 # AAF Deployment 2015
 
-A number of pages on strands_management describe the AAF scenario in greater detail:
+A number of pages on [strands_management](https://github.com/strands-project/strands_management) (restricted access) describe the AAF scenario in greater detail:
 * [General Scenario description](https://github.com/strands-project/strands_management/wiki/Y2-Integration---Care-Scenarios)
   * Bellbot (lead by Yiannis)
   * Walking Group (lead by Christian D)
