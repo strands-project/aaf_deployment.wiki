@@ -46,3 +46,8 @@ A number of pages on [strands_management](https://github.com/strands-project/str
 * (Video-)Recording will be disabled in the therapy wing (AAF to indicate the topological nodes that should be excluded)
 * An additional web cam shall be place above the screen for recording interactions. This shall be continuously recording data (using data_compression node) whenever permitted at low framerate.
 * Data will be uploaded during charging period to the control-PC 
+
+### Setup Henry
+
+* Networking:
+  * when WIFI network connection drops we shall try to reconnect automatically by pasting [nm-connect.sh](https://gist.githubusercontent.com/marc-hanheide/8b79676812f8710b90bb/raw/55a2246a65ae367874477344edb7401d085e7ec9/nm-reconnect.sh) into root's crontab (`sudo crontab -e`)
