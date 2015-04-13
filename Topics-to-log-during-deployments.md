@@ -91,7 +91,7 @@ Move base:
 * `/move_base/DWAPlannerROS/local_plan` - local plan
 * `/move_base/goal` - current goal
 
-Task executor:
+Task executor (logged elsewhere, skipping):
 -------------
 
 * `/execute_policy_mode/Statistics` - Scheduling stats, times etc?
