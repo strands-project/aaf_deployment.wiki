@@ -47,7 +47,7 @@ Topological nav:
 Monitored nav:
 -------------
 
-* `/monitored_navigation/monitored_nav_event` - ?
+* `/monitored_navigation/monitored_nav_event` - (Already logged by Bruno?)
 * `/monitored_navigation/srv_pause_requested` - ?
 * `/monitored_navigation/stuck_on_carpet` - Stuck on carpet state
 * `/monitored_navigation/pause_requested` - Nav pause
