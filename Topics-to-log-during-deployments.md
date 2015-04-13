@@ -4,65 +4,61 @@ Topics to log:
 Robot status:
 -------------
 
-* `/tf`
-* `/robot_pose`
-* `/cmd_vel`
-* `/goal`
-* `/mileage`
-* `/motor_status`
+* `/tf` - The tf description
+* `/robot_pose` - Also in tf but might as well
+* `/cmd_vel` - Velocity sent to motors
+* `/goal` - Might be the move base goal
+* `/mileage` - Distance traveled
+* `/motor_status` - Is motor stop on? Free run etc.
 
-* `/head/actual_state`
-* `/head/cmd_light_state`
-* `/head/commanded_state`
+* `/head/actual_state` - Positions of eyes
+* `/head/cmd_light_state` - Eye lights
+* `/head/commanded_state` - Eye position commands?
 
-* `/barrier_status`
-* `/battery_state`
-* `/bumper`
-* `/charger_status`
-* `/rfid`
+* `/barrier_status` - Magnetic strip?
+* `/battery_state` - Is charging, battery percentage etc.
+* `/bumper` - Is bumper pressed?
+* `/charger_status` - Charging status
+* `/rfid` - Magnetic strip etc.
 
-* `/diagnostics`
+* `/diagnostics` - Network status, joystick driver status, PTU status etc.
 
-* `/SetPTUState/goal`
-* `/ResetPtu/goal`
+* `/SetPTUState/goal` - PTU position command
+* `/ResetPtu/goal` - PTU reset command
 
-* `/EBC/parameter_updates`
-* `/Charger/parameter_updates`
+* `/EBC/parameter_updates` - cfg changes of ebc
+* `/Charger/parameter_updates` - cfg changes of charger
 
 Topological nav:
 -------------
 
-* `/topological_navigation/Edge`
-* `/topological_navigation/Route`
-* `/topological_navigation/Statistics`
+* `/topological_navigation/Route` - current route through nodes
+* `/topological_navigation/Statistics` - statistics on top nav (already logged but might as well)
 
-* `/current_node`
-* `/current_edge`
-* `/closest_node`
-* `/top_nodes_std`
+* `/current_node` - current node in topo nav
+* `/current_edge` - current edge in topo nav
+* `/closest_node` - closest node in topo nav
 
 Monitored nav:
 -------------
 
-* `/monitored_navigation/monitored_nav_event`
-* `/monitored_navigation/srv_pause_requested`
-* `/monitored_navigation/stuck_on_carpet`
-* `/monitored_navigation/pause_requested`
+* `/monitored_navigation/monitored_nav_event` - ?
+* `/monitored_navigation/srv_pause_requested` - ?
+* `/monitored_navigation/stuck_on_carpet` - Stuck on carpet state
+* `/monitored_navigation/pause_requested` - Nav pause
 
-* `/current_schedule`
-
-* `/do_backtrack/goal`
+* `/do_backtrack/goal` - Command to do the backtrack recovery
 
 Communication:
 -------------
 
-* `/speak/goal`
-* `/mary_tts/speak`
+* `/speak/goal` - mary tts speak command
+* `/mary_tts/speak` - same?
 
-* `/strands_emails/goal`
-* `/strands_image_tweets/goal`
+* `/strands_emails/goal` - send email command
+* `/strands_image_tweets/goal` - send image tweet command
 
-* `/pygame_player_negotiation`
+* `/pygame_player_negotiation` - highest audio priority + node?
 
 Docking servers:
 -------------
@@ -87,21 +83,22 @@ Move base:
 
 * `/map_updates`
 
-* `/move_base/NavfnROS/plan`
-* `/move_base/current_goal`
-* `/move_base/DWAPlannerROS/global_plan`
-* `/move_base/DWAPlannerROS/local_plan`
-* `/move_base/goal`
+* `/move_base/NavfnROS/plan` - local plan?
+* `/move_base/current_goal` - current goal
+* `/move_base/DWAPlannerROS/global_plan` - global plan
+* `/move_base/DWAPlannerROS/local_plan` - local plan
+* `/move_base/goal` - current goal
 
 Task executor:
 -------------
 
-* `/execute_policy_mode/Statistics`
-* `/task_executor/events`
+* `/execute_policy_mode/Statistics` - Scheduling stats, times etc?
+* `/task_executor/events` - ?
+* `/current_schedule` - Current schedule
 
 Routine related:
 -------------
 
-* `/wait_node/goal`
+* `/wait_node/goal` - Action goal for wait action
 * `/wait_node/result`
 * `/wait_node/cancel`
