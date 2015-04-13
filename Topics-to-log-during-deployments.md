@@ -1,6 +1,11 @@
 Topics to log:
 =============
 
+Ros message printouts (above warning priority):
+-------------
+
+* `/rosout`
+
 Robot status:
 -------------
 
@@ -74,9 +79,6 @@ Docking servers:
 * `/undocking/goal`
 * `/undocking/result`
 * `/undocking/cancel`
-
-
-* `/rosout`
 
 Move base:
 -------------
