@@ -101,7 +101,7 @@ Routine related:
 Already logged (won't be logged by this):
 =============
 
-Task executor (logged elsewhere, skipping):
+Task executor:
 -------------
 
 * `/execute_policy_mode/Statistics` - Scheduling stats, times etc?
