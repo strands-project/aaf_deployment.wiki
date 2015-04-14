@@ -91,16 +91,19 @@ Move base:
 * `/move_base/DWAPlannerROS/local_plan` - local plan
 * `/move_base/goal` - current goal
 
-Task executor (logged elsewhere, skipping):
--------------
-
-* `/execute_policy_mode/Statistics` - Scheduling stats, times etc?
-* `/task_executor/events` - ?
-* `/current_schedule` - Current schedule
-
 Routine related:
 -------------
 
 * `/wait_node/goal` - Action goal for wait action
 * `/wait_node/result`
 * `/wait_node/cancel`
+
+Already logged (won't be logged by this):
+=============
+
+Task executor (logged elsewhere, skipping):
+-------------
+
+* `/execute_policy_mode/Statistics` - Scheduling stats, times etc?
+* `/task_executor/events` - ?
+* `/current_schedule` - Current schedule
