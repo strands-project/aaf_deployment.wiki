@@ -11,6 +11,21 @@ A number of pages on [strands_management](https://github.com/strands-project/str
 * [General task and Deliverables for yr2](https://github.com/strands-project/strands_management/wiki/Y2-Tasks)
 * [Overview of STRANDS packaging and releasing procedures](https://github.com/strands-project/strands_management/wiki/STRANDS-software-packaging,-deployment,-and-testing-(using-Jenkins))
 
+## Tasks that can be scheduled
+
+Besides the normal info_task that is scheduled by `infremen` every 10 minutes to run for 5 minutes, we can schedule tasks in the [Google Calendar](https://www.google.com/calendar/embed?title=Henry&#39;s%20schedule&amp;showCalendars=0&amp;height=600&amp;wkst=2&amp;hl=de&amp;bgcolor=%23FFFFFF&amp;src=henry.strands%40hanheide.net&amp;color=%23B1365F&amp;ctz=Europe%2FVienna). Here's a list of possible tasks, the "Where" field of an event must name a valid waypoint.
+
+* `info_task`: Run the info terminal at a given waypoint
+* [`charging_task`](https://github.com/strands-project/aaf_deployment/blob/indigo-devel/aaf_bringup/launch/aaf_routine.launch#L20): effectively waits at a given waypoint being non-interruptible. The duration is taken from the actual window and by default 10 minutes are subtracted for the execution time. The waypoint for charging on the docking station should be "ChargingPoint", but we could manually charge somewhere else. 
+* [`maintenance_task`](https://github.com/strands-project/aaf_deployment/blob/indigo-devel/aaf_bringup/launch/aaf_routine.launch#L25): pretty much the same as `charging_task`, but interruptible
+* [`bellbot_action_server`](https://github.com/strands-project/strands_hri/blob/hydro-devel/bellbot_action_server/scripts/bellbot_server.py#L95) Start a bellbot task to guide a person to a destination. The Waypoint given is the one where the robot is to pick up the person (usually "Rezeption").
+* [`walking_group_slow`](https://github.com/strands-project/aaf_deployment/blob/indigo-devel/aaf_walking_group/etc/walking_groups.yaml#L2): Start the *slow* walking group. The Waypoint given here is pretty useless, as the tour is hard coded.
+* [`walking_group_fast`](https://github.com/strands-project/aaf_deployment/blob/indigo-devel/aaf_walking_group/etc/walking_groups.yaml#L26): Start the *fast* walking group. The Waypoint given here is pretty useless, as the tour is hard coded.
+* [`store_logs`](https://github.com/strands-project/aaf_deployment/blob/indigo-devel/aaf_logging/scripts/store_logs_task.py): runs the message_store replication, configured [here](https://github.com/strands-project/aaf_deployment/blob/indigo-devel/aaf_logging/launch/logging.launch#L21)
+
+
+
+
 ## General structure
 
 * The deployment shall be based on released packages on indigo amd64
