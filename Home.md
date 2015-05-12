@@ -22,6 +22,7 @@ Besides the normal info_task that is scheduled by `infremen` every 10 minutes to
 * [`walking_group_slow`](https://github.com/strands-project/aaf_deployment/blob/indigo-devel/aaf_walking_group/etc/walking_groups.yaml#L2): Start the *slow* walking group. The Waypoint given here is pretty useless, as the tour is hard coded.
 * [`walking_group_fast`](https://github.com/strands-project/aaf_deployment/blob/indigo-devel/aaf_walking_group/etc/walking_groups.yaml#L26): Start the *fast* walking group. The Waypoint given here is pretty useless, as the tour is hard coded.
 * [`store_logs`](https://github.com/strands-project/aaf_deployment/blob/indigo-devel/aaf_logging/scripts/store_logs_task.py): runs the message_store replication, configured [here](https://github.com/strands-project/aaf_deployment/blob/indigo-devel/aaf_logging/launch/logging.launch#L21)
+* [`/topological_prediction/build_temporal_model`](https://github.com/strands-project/aaf_deployment/issues/198) should be run every day in the evening in a ~5 minute window.
 
 
 
