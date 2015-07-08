@@ -68,3 +68,5 @@ Besides the normal info_task that is scheduled by `infremen` every 10 minutes to
 * Networking:
   * when WIFI network connection drops we shall try to reconnect automatically by pasting [nm-connect.sh](https://gist.githubusercontent.com/marc-hanheide/8b79676812f8710b90bb/raw/55a2246a65ae367874477344edb7401d085e7ec9/nm-reconnect.sh) into root's crontab (`sudo crontab -e`)
 * Voice: [script](https://github.com/strands-project/aaf_deployment/commit/a169858c4a426febf8cf7149a5411375262c57c4) added that sets Henry's voice
+
+## Deployment Feedback
