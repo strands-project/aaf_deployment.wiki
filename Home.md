@@ -2,6 +2,15 @@ __This is a public Wiki, no confidential information to go in here!__
 
 # AAF Deployment 2015
 
+**Discussions of improvements in Google doc shared via mailing list (can't link here, as it's public)**
+
+
+
+
+---
+
+# AAF Deployment 2015
+
 A number of pages on [strands_management](https://github.com/strands-project/strands_management) (restricted access) describe the AAF scenario in greater detail:
 * [General Scenario description](https://github.com/strands-project/strands_management/wiki/Y2-Integration---Care-Scenarios)
   * Bellbot (lead by Yiannis)
