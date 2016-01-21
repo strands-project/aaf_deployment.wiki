@@ -4,7 +4,8 @@ __This is a public Wiki, no confidential information to go in here!__
 
 **Discussions of improvements in Google doc shared via mailing list (can't link here, as it's public)**
 
-
+* Can run during night in Administration Wing, including the lobby (effectively y1 area)
+* see [issues](https://github.com/strands-project/aaf_deployment/milestones/aaf-predeployment-2016)
 
 
 ---
