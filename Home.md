@@ -7,6 +7,12 @@ __This is a public Wiki, no confidential information to go in here!__
 * Can run during night in Administration Wing, including the lobby (effectively y1 area)
 * see [issues](https://github.com/strands-project/aaf_deployment/milestones/aaf-predeployment-2016)
 
+## AAF Press Dates
+* 05.04. 13:00 CET Short interview for local press (Die ganze Woche")
+* 05.04. 15:00 CET Filming/short interview for RT (Russian Television abroad)
+* 06.04. 13:00 Short interview and photo for local press ("Bezirksblatt")
+* 14.04. 14:30 Interviews for Autrian radio
+
 
 ---
 
